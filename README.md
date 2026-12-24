@@ -1,2 +1,32 @@
-# homecloud
-HomeCloud — private LAN file sharing for Windows and Android
+![HomeCloud](docs/header.svg)
+
+# HomeCloud
+
+Локальный файловый обмен между Windows и Android без внешней облачной службы.
+
+## Возможности
+
+- Собственное хранилище в выбранной папке
+- QR-подключение к хосту
+- Веб-панель и Android-клиент
+- Локальная сеть, контроль доступа владельцем
+
+## Технологии и запуск
+
+Go, Android Java, HTML/CSS/JavaScript.
+
+1. Клонируйте репозиторий.
+2. Скачайте `homecloud-build-assets.zip` из [релизов](https://github.com/Oncillaa/homecloud/releases) и распакуйте в корень проекта.
+3. Следуйте [инструкции по сборке](ORIGINAL-README.md).
+
+SHA-256 архива: `ca2e44798890aa828858593188f8b3131cad7652d8dfc0c31dd992ba7eaf3f37`
+
+## Статус
+
+Это исходный снимок проекта. Не подключайте сторонние или чужие устройства без разрешения. Повторная сборка этой публикации на Windows/Android ещё не подтверждена; это не финальный готовый релиз APK/EXE.
+
+Уведомления и лицензии сторонних компонентов сохранены. Отдельная лицензия на авторский код не объявлена.
+
+---
+
+[Oncillaa](https://github.com/Oncillaa) · [Oncilla / код](https://t.me/Oncilla_dev)
