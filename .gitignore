@@ -1,0 +1,12 @@
+**/.env
+**/.env.*
+**/*.jks
+**/*.keystore
+**/*.p12
+**/*.pem
+**/local.properties
+**/build/
+**/.gradle/
+**/node_modules/
+**/*.apk
+**/*.log
