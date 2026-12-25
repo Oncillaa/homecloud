@@ -1,4 +1,4 @@
-![HomeCloud](docs/header.svg)
+![HomeCloud — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
 
 # HomeCloud
 
