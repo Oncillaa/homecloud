@@ -1,4 +1,4 @@
-![HomeCloud — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![HomeCloud · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 # HomeCloud
 

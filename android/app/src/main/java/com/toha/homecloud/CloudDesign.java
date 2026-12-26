@@ -10,13 +10,15 @@ import android.text.TextUtils;
 
 /** Native, scalable visual vocabulary. No icon fonts or remote resources. */
 final class CloudDesign {
- static final int BG=0xff0c151c, CARD=0xff15242d, SURFACE=0xff1a2c36, FIELD=0xff101e27, EDGE=0xff314652, WHITE=0xffeff8fb, MUTED=0xffa4bac4, MINT=0xff82edcd, JADE=0xff143c36, SKY=0xff90c9f8, GOLD=0xfff0cc92, ALERT=0xffffc5a5;
+ static final int BG=0xff0a1119, CARD=0xff0f1923, SURFACE=0xff152330, FIELD=0xff0b131c, EDGE=0xff344b5a;
+ static final int WHITE=0xffedf4f5, MUTED=0xffbbcbd1, ICE=0xffa4d6e0, TINT=0xff183442;
+ static final int SKY=0xff79b7d1, GOLD=0xffe8bc83, ALERT=0xffffc5a5;
  final Context c;
  CloudDesign(Context c){this.c=c;}
  int dp(float v){return Math.round(v*c.getResources().getDisplayMetrics().density);}
  GradientDrawable shape(int fill,int radius,int border){GradientDrawable g=new GradientDrawable();g.setColor(fill);g.setCornerRadius(dp(radius));if(border!=0)g.setStroke(dp(1),border);return g;}
- Drawable action(int fill,int radius,int border){return new RippleDrawable(ColorStateList.valueOf(0x337fd8bb),shape(fill,radius,border),shape(-1,radius,0));}
- TextView txt(String s,float size,int color,boolean bold){TextView v=new TextView(c);v.setText(s);v.setTextSize(size);v.setTextColor(color);v.setTypeface(Typeface.create(bold?"sans-serif-medium":"sans-serif",Typeface.NORMAL));v.setIncludeFontPadding(false);v.setGravity(Gravity.CENTER_VERTICAL);return v;}
+ Drawable action(int fill,int radius,int border){return new RippleDrawable(ColorStateList.valueOf(0x3379b7d1),shape(fill,radius,border),shape(-1,radius,0));}
+ TextView txt(String s,float size,int color,boolean bold){TextView v=new TextView(c);v.setText(s);v.setTextSize(size);v.setTextColor(color);v.setTypeface(Typeface.create(bold?"sans-serif-medium":"sans-serif",Typeface.NORMAL));if(bold&&size>=21)v.setLetterSpacing(-.025f);v.setIncludeFontPadding(false);v.setGravity(Gravity.CENTER_VERTICAL);return v;}
  void one(TextView t){t.setSingleLine(true);t.setEllipsize(TextUtils.TruncateAt.END);}
  LinearLayout col(){LinearLayout v=new LinearLayout(c);v.setOrientation(1);return v;}
  LinearLayout row(){LinearLayout v=new LinearLayout(c);v.setOrientation(0);v.setGravity(Gravity.CENTER_VERTICAL);return v;}
@@ -25,8 +27,8 @@ final class CloudDesign {
  LinearLayout.LayoutParams grow(){return new LinearLayout.LayoutParams(0,-2,1);}
  void gap(LinearLayout v,int n){View x=new View(c);v.addView(x,v.getOrientation()==1?lp(1,n):lp(n,1));}
  Icon icon(String key,int color){return new Icon(c,key,color);}
- LinearLayout button(String glyph,String title,boolean strong,Runnable click){LinearLayout b=row();b.setGravity(Gravity.CENTER);b.setBackground(action(strong?MINT:SURFACE,14,strong?0:EDGE));pad(b,8,2,8,2);int fg=strong?0xff11362e:WHITE;b.addView(icon(glyph,fg),lp(21,21));gap(b,7);TextView t=txt(title,15,fg,true);one(t);b.addView(t);b.setOnClickListener(v->click.run());b.setFocusable(true);b.setContentDescription(title);return b;}
- View tool(String glyph,String label,Runnable click){FrameLayout f=new FrameLayout(c);f.setBackground(action(SURFACE,13,EDGE));f.addView(icon(glyph,WHITE),new FrameLayout.LayoutParams(dp(20),dp(20),Gravity.CENTER));f.setFocusable(true);f.setOnClickListener(v->click.run());f.setContentDescription(label);return f;}
+ LinearLayout button(String glyph,String title,boolean strong,Runnable click){LinearLayout b=row();b.setGravity(Gravity.CENTER);b.setBackground(action(strong?ICE:SURFACE,10,strong?0:EDGE));pad(b,8,2,8,2);int fg=strong?0xff0a1720:WHITE;b.addView(icon(glyph,fg),lp(21,21));gap(b,7);TextView t=txt(title,15,fg,true);one(t);b.addView(t);b.setOnClickListener(v->click.run());b.setFocusable(true);b.setContentDescription(title);return b;}
+ View tool(String glyph,String label,Runnable click){FrameLayout f=new FrameLayout(c);f.setBackground(action(SURFACE,10,EDGE));f.addView(icon(glyph,WHITE),new FrameLayout.LayoutParams(dp(20),dp(20),Gravity.CENTER));f.setFocusable(true);f.setOnClickListener(v->click.run());f.setContentDescription(label);return f;}
  static final class Icon extends View {
    String kind; int color; Paint p=new Paint(1); Canvas canvas;
    Icon(Context c,String k,int x){super(c);kind=k;color=x;setImportantForAccessibility(IMPORTANT_FOR_ACCESSIBILITY_NO);}

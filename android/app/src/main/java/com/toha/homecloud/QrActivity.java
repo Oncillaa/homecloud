@@ -28,7 +28,7 @@ import java.util.concurrent.Executors;
 @SuppressWarnings("deprecation")
 public final class QrActivity extends Activity implements TextureView.SurfaceTextureListener {
     private static final int REQUEST_CAMERA = 760;
-    private static final int SCREEN = 0xff101b20, WHITE = 0xfff1f7f5, MINT = 0xff7ee8ca;
+    private static final int SCREEN = 0xff0a1119, WHITE = 0xffedf4f5, ICE = 0xffa4d6e0;
     private final Handler main = new Handler(Looper.getMainLooper());
     private final ExecutorService worker = Executors.newSingleThreadExecutor();
     private FrameLayout frame;
@@ -54,7 +54,7 @@ public final class QrActivity extends Activity implements TextureView.SurfaceTex
         title.setText("Сканировать QR"); title.setTextSize(24); title.setTextColor(WHITE);
         root.addView(title);
         message = new TextView(this);
-        message.setTextSize(15); message.setTextColor(MINT);
+        message.setTextSize(15); message.setTextColor(ICE);
         message.setPadding(0,dp(8),0,dp(10));
         message.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         message.setText("Наведи камеру на QR-код из окна «Домашнее облако» на ПК.");

@@ -1,14 +1,14 @@
 <resources>
   <string name="app_name">Домашнее облако</string>
-  <color name="icon_bg">#133930</color>
+  <color name="icon_bg">#0A1119</color>
   <style name="HomeCloudBase" parent="@android:style/Theme.Material.NoActionBar">
     <item name="android:fontFamily">sans</item>
-    <item name="android:colorAccent">#9BE7AB</item>
-    <item name="android:windowBackground">#101914</item>
-    <item name="android:statusBarColor">#101914</item>
-    <item name="android:navigationBarColor">#101914</item>
+    <item name="android:colorAccent">#A4D6E0</item>
+    <item name="android:windowBackground">#0A1119</item>
+    <item name="android:statusBarColor">#0A1119</item>
+    <item name="android:navigationBarColor">#0A1119</item>
     <item name="android:windowLightStatusBar">false</item>
-    <item name="android:colorControlHighlight">#449BE7AB</item>
+    <item name="android:colorControlHighlight">#4479B7D1</item>
   </style>
   <style name="AppTheme" parent="@style/HomeCloudBase"/>
 </resources>
